@@ -1,0 +1,47 @@
+.homepage-hero {
+	background: linear-gradient(180deg, rgba(14,165,164,0.06), rgba(59,130,246,0.02));
+	padding: 60px 0;
+
+	.hero-inner {
+		max-width: $layout-max-width;
+		margin: 0 auto;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 24px;
+	}
+
+	.hero-content {
+		flex: 1 1 55%;
+
+		h1 {
+			font-size: 2.5rem;
+			font-weight: $font-weight-bold;
+			color: $theme-light-black;
+			margin-bottom: 12px;
+			line-height: 1.08;
+		}
+
+		p {
+			color: $default-color;
+			margin-bottom: 18px;
+			font-size: 1.05rem;
+		}
+
+		.hero-cta {
+			.btn-primary {
+				background-color: $primary-color;
+				border-color: $primary-color;
+				color: $white;
+				padding: 12px 22px;
+				border-radius: $border-radius-circle;
+				font-weight: $font-weight-medium;
+			}
+		}
+	}
+
+	.hero-image {
+		flex: 1 1 40%;
+		img { max-width: 100%; border-radius: $border-radius-primary; box-shadow: $box-shadow-custom; }
+	}
+}

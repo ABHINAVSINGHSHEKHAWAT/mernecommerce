@@ -1,0 +1,64 @@
+// UI polish and utility overrides
+
+// Brand color — tweak as needed
+$brand: #0d6efd;
+$muted: #6c757d;
+
+body {
+	font-family: 'Helvetica Neue', Arial, sans-serif;
+	color: #343a40;
+	background-color: #f8f9fa;
+}
+
+.app-container {
+	padding: 1.25rem;
+}
+
+// Buttons
+.btn-primary {
+	background-color: $brand !important;
+	border-color: darken($brand, 7%) !important;
+	box-shadow: 0 2px 8px rgba(13,110,253,0.12);
+	transition: all 160ms ease-in-out;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+	transform: translateY(-1px);
+}
+
+// Cards
+.card {
+	border: 1px solid rgba(0,0,0,0.06);
+	border-radius: 10px;
+	box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.card .card-title {
+	font-weight: 600;
+	color: #212529;
+}
+
+// Product grid tweaks
+.product-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 1rem;
+}
+
+.product-card img {
+	max-width: 100%;
+	height: 180px;
+	object-fit: cover;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+}
+
+// Utility spacing helpers
+.mt-1-5 { margin-top: 1.5rem !important; }
+.mb-1-5 { margin-bottom: 1.5rem !important; }
+
+// Responsive small tweaks
+@media (max-width: 576px) {
+	.product-card img { height: 140px; }
+	.app-container { padding: 0.75rem; }
+}
